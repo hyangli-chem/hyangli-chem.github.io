@@ -180,6 +180,8 @@ sup { font-size: .65em; }
 .activity-gallery { display: grid; grid-template-columns: minmax(0,344px) minmax(0,240px); align-items: start; gap: 16px; max-width: 600px; margin-top: 20px; }
 .activity-gallery .activity-photo { margin: 0; }
 .activity-gallery--panoramic { grid-template-columns: minmax(0, 1.927fr) minmax(0, 1fr); max-width: 818px; }
+.activity-gallery--guests { grid-template-columns: minmax(0,180px) minmax(0,239px); max-width: 435px; }
+.activity-entry > .activity-gallery-caption { max-width: 540px; margin-top: 10px; font-size: 14px; }
 .photo-viewer { color: var(--ink); background: var(--paper); border: 0; border-radius: 4px; padding: 16px; max-width: calc(100vw - 32px); max-height: calc(100dvh - 32px); margin: auto; overflow: auto; }
 .photo-viewer::backdrop { background: rgb(0 0 0 / 72%); }
 .photo-toolbar { display: flex; justify-content: flex-end; margin-bottom: 8px; }
